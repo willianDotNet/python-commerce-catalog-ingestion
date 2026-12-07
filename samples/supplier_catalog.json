@@ -1,0 +1,95 @@
+{
+  "supplier": "Fornecedores Atlântico",
+  "schema_version": "2.0",
+  "items": [
+    {
+      "schema_version": "2.0",
+      "sku": "atl_fone_100",
+      "name": "Headset Noise Cancelling Atlântico",
+      "description": "Bluetooth 5.3 com 40h de bateria",
+      "category": "Áudio e Vídeo",
+      "brand": "Atlântico Audio",
+      "ean": "7891234567890",
+      "price": "499.90",
+      "currency": "BRL",
+      "stock_qty": 60,
+      "supplier_code": "ATLANTICO",
+      "tags": ["bluetooth", "anc", "home-office"],
+      "active": true,
+      "variants": [
+        {
+          "variant_sku": "ATL-FONE-100-PRETO",
+          "name": "Preto Fosco",
+          "attributes": {"cor": "Preto"},
+          "price_delta": "0.00",
+          "stock_qty": 40
+        },
+        {
+          "variant_sku": "ATL-FONE-100-PRATA",
+          "name": "Prata",
+          "attributes": {"cor": "Prata"},
+          "price_delta": "20.00",
+          "stock_qty": 20
+        }
+      ]
+    },
+    {
+      "schema_version": "2.0",
+      "sku": "ATL-MONITOR-27",
+      "name": "Monitor IPS 27 Polegadas QHD",
+      "description": "Painel 144Hz calibrado de fábrica",
+      "category": "Monitores",
+      "brand": "Atlântico Vision",
+      "ean": "7899876543210",
+      "price": "1899.00",
+      "currency": "BRL",
+      "stock_qty": 18,
+      "supplier_code": "ATLANTICO",
+      "tags": ["qhd", "144hz"],
+      "active": true,
+      "variants": []
+    },
+    {
+      "schema_version": "2.0",
+      "sku": "ATL-MONITOR-27",
+      "name": "Monitor IPS 27 Polegadas QHD (Lote 2)",
+      "description": "Painel 144Hz calibrado de fábrica — revisão 2",
+      "category": "Monitores",
+      "brand": "Atlântico Vision",
+      "ean": "7899876543210",
+      "price": "1849.00",
+      "currency": "BRL",
+      "stock_qty": 25,
+      "supplier_code": "ATLANTICO",
+      "tags": ["qhd", "144hz", "promocao"],
+      "active": true,
+      "variants": []
+    },
+    {
+      "schema_version": "2.0",
+      "sku": "ATL-INVALID-EAN",
+      "name": "Mouse Sem Fio EAN Inválido",
+      "category": "Periféricos",
+      "brand": "Atlântico Gear",
+      "ean": "123-ABC",
+      "price": "129.90",
+      "currency": "BRL",
+      "stock_qty": 50,
+      "supplier_code": "ATLANTICO",
+      "tags": ["wireless"],
+      "active": true
+    },
+    {
+      "schema_version": "2.0",
+      "sku": "ATL-ZERO-PRICE",
+      "name": "Cabo USB-C Preço Zero",
+      "category": "Acessórios",
+      "brand": "Atlântico Gear",
+      "ean": "7891112223334",
+      "price": "0.00",
+      "currency": "BRL",
+      "stock_qty": 200,
+      "supplier_code": "ATLANTICO"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+sku,name,description,category,price,currency,stock_qty,supplier_code,variants
+" atl_cafe_001 ","Cafeteira Expresso Atlântico Pro","Cafeteira inox 15 bar","Eletrodomésticos",649.90,BRL,35,ATLANTICO,"[{""variant_sku"": ""atl_cafe_001_110v"", ""name"": ""110V"", ""attributes"": {""voltagem"": ""110V""}, ""price_delta"": ""0.00"", ""stock_qty"": 20}, {""variant_sku"": ""atl_cafe_001_220v"", ""name"": ""220V"", ""attributes"": {""voltagem"": ""220V""}, ""price_delta"": ""10.00"", ""stock_qty"": 15}]"
+ATL-TECLADO-02,Teclado Mecânico Compacto,Switch linear silencioso,Periféricos,329.50,BRL,80,ATLANTICO,"[{""variant_sku"": ""ATL-TECLADO-02-PTBR"", ""name"": ""Layout ABNT2"", ""attributes"": {""layout"": ""ABNT2""}, ""price_delta"": ""0.00"", ""stock_qty"": 80}]"
+ATL-TECLADO-02,Teclado Mecânico Compacto (Atualizado),Switch linear silencioso v2,Periféricos,339.90,BRL,95,ATLANTICO,"[{""variant_sku"": ""ATL-TECLADO-02-PTBR"", ""name"": ""Layout ABNT2"", ""attributes"": {""layout"": ""ABNT2""}, ""price_delta"": ""0.00"", ""stock_qty"": 95}]"
+ATL-BAD-PRICE,Produto Preço Negativo,Item inválido para relatório,Periféricos,-15.00,BRL,10,ATLANTICO,
+"!!!",SKU Inválido,Caracteres proibidos no SKU,Casa,49.90,BRL,5,ATLANTICO,
+ATL-MOCHILA-03,Mochila Impermeável Atlântico 25L,Compartimento acolchoado para notebook,Acessórios,219.00,BRL,42,ATLANTICO,"[{""variant_sku"": ""ATL-MOCHILA-03-PRETA"", ""name"": ""Preta"", ""attributes"": {""cor"": ""Preta""}, ""price_delta"": ""0.00"", ""stock_qty"": 42}]"
+ATL-BAD-VAR,Produto Variante JSON Quebrado,Variante malformada,Acessórios,89.90,BRL,12,ATLANTICO,"{json-quebrado"
+ATL-GARRAFA-04,Garrafa Térmica Inox 750ml,Conserva temperatura por 12h,Casa e Cozinha,94.90,BRL,120,ATLANTICO,
